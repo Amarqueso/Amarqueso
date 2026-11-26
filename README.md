@@ -68,12 +68,6 @@ Tenho cerca de 2 anos de experiência na área de dados. Já atuei no Banco do B
 
 ---
 
-## 📊 GitHub em números
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Amarqueso&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Amarqueso&layout=compact&theme=tokyonight&hide_border=true)
-
 ---
 
 <div align="center">
