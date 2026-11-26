@@ -43,7 +43,6 @@ Tenho cerca de 2 anos de experiência na área de dados. Já atuei no Banco do B
 
 **Desenvolvimento e ferramentas**
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -53,7 +52,7 @@ Tenho cerca de 2 anos de experiência na área de dados. Já atuei no Banco do B
 
 ## 📌 Projetos em destaque
 
-- **[Proteção Inteligente](https://github.com/Amarqueso/datathon-protecao-inteligente-empresarial)**: motor explicável de recomendação de Seguro Empresarial, desenvolvido no Datathon BB Seguros (2º lugar).
+- **[Datathon BB Seguros](https://github.com/Amarqueso/datathon-protecao-inteligente-empresarial)**: motor explicável de recomendação de Seguro Empresarial, desenvolvido no Datathon BB Seguros (2º lugar).
 - **[Hackathon NASA](https://github.com/Amarqueso/hackaton-nasa)**: solução do Space Apps Challenge (2º lugar).
 - **[Pipeline ETL de dados meteorológicos](https://github.com/Amarqueso/pipeline_etl_weather_data)**: pipeline de extração, transformação e carga de dados de clima.
 - **[Case BB Previdência](https://github.com/Amarqueso/Case_bb_previdencia)**: análise e modelagem de dados previdenciários.
