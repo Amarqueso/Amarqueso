@@ -51,12 +51,24 @@ Tenho cerca de 2 anos de experiência na área de dados. Já atuei no Banco do B
 
 ---
 
-## 📌 Projetos em destaque
+## 📌 Projetos principais
 
 - **[Proteção Inteligente](https://github.com/Amarqueso/datathon-protecao-inteligente-empresarial)**: motor explicável de recomendação de Seguro Empresarial, desenvolvido no Datathon BB Seguros (2º lugar).
 - **[Hackathon NASA](https://github.com/Amarqueso/hackaton-nasa)**: solução do Space Apps Challenge (2º lugar).
 - **[Pipeline ETL de dados meteorológicos](https://github.com/Amarqueso/pipeline_etl_weather_data)**: pipeline de extração, transformação e carga de dados de clima.
 - **[Case BB Previdência](https://github.com/Amarqueso/Case_bb_previdencia)**: análise e modelagem de dados previdenciários.
+
+---
+
+## 📚 Estudos e projetos secundários
+
+- [Análise de sentimento – Loja Maromba](https://github.com/Amarqueso/analise_de_sentimento_loja_maromba): web scraping e NLP em avaliações de produtos.
+- [Recomendação de filmes](https://github.com/Amarqueso/recomendacao_filmes): sistema de recomendação em Jupyter Notebook.
+- [Análise estatística – VALE3](https://github.com/Amarqueso/Analise_estatistica_VALE3): estatística aplicada a ações.
+- [Banco TP2](https://github.com/Amarqueso/banco_tp2) e [Cadastramento](https://github.com/Amarqueso/cadastramento): exercícios de bancos de dados e cadastro.
+- [CRUD em PHP](https://github.com/Amarqueso/CRUD-PHP): operações básicas de cadastro com PHP.
+- [APC](https://github.com/Amarqueso/apc), [DesafioPF](https://github.com/Amarqueso/desafiopf), [Quem vai ser o robô](https://github.com/Amarqueso/quemvaiserorobo) e [Katia Jaccoud – site](https://github.com/Amarqueso/katiajaccoudsite): projetos de estudo e páginas.
+- [Amarqueso.github.io](https://github.com/Amarqueso/Amarqueso.github.io): site estático.
 
 ---
 
